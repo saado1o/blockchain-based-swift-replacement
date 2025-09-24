@@ -1,0 +1,5 @@
+sender1 / pass
+receiver1 / pass
+auth1 / pass
+bank1 / pass
+admin / admin

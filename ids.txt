@@ -1,0 +1,7 @@
+✅ Accepted Login Credentials
+|         |      |        |            | 
+| sender1 | pass | Sender | SenderPage | 
+| receiver1 | pass | Receiver | ReceiverPage | 
+| auth1 | pass | Authorizer | AuthorizerPage | 
+| admin | admin | Admin | AdminPage | 
+| bank1 | pass | Bank | BankPage | 
